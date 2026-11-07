@@ -17779,6 +17779,12 @@
     },
     {
         "fii": "BTHI11",
+        "data_base": "05/11/2026",
+        "data_de_pagamento": "16/11/2026",
+        "valor_por_cota": "0.45"
+    },
+    {
+        "fii": "BTHI11",
         "data_base": "05/10/2026",
         "data_de_pagamento": "15/10/2026",
         "valor_por_cota": "0.45"
@@ -91948,6 +91954,12 @@
         "data_base": "30/06/2023",
         "data_de_pagamento": "14/07/2023",
         "valor_por_cota": "5.89"
+    },
+    {
+        "fii": "PNPR11",
+        "data_base": "06/11/2026",
+        "data_de_pagamento": "13/11/2026",
+        "valor_por_cota": "1.15"
     },
     {
         "fii": "PNPR11",
