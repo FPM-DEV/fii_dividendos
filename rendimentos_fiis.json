@@ -6079,6 +6079,12 @@
     },
     {
         "fii": "FYTO11",
+        "data_base": "09/11/2026",
+        "data_de_pagamento": "16/11/2026",
+        "valor_por_cota": "0.10"
+    },
+    {
+        "fii": "FYTO11",
         "data_base": "07/10/2026",
         "data_de_pagamento": "15/10/2026",
         "valor_por_cota": "0.10"
