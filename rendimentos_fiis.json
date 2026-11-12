@@ -10855,6 +10855,12 @@
     },
     {
         "fii": "BLCA11",
+        "data_base": "10/11/2026",
+        "data_de_pagamento": "17/11/2026",
+        "valor_por_cota": "0.55"
+    },
+    {
+        "fii": "BLCA11",
         "data_base": "09/09/2026",
         "data_de_pagamento": "16/09/2026",
         "valor_por_cota": "0.55"
@@ -22501,6 +22507,12 @@
     },
     {
         "fii": "CCME11",
+        "data_base": "10/11/2026",
+        "data_de_pagamento": "17/11/2026",
+        "valor_por_cota": "0.09"
+    },
+    {
+        "fii": "CCME11",
         "data_base": "08/10/2026",
         "data_de_pagamento": "16/10/2026",
         "valor_por_cota": "0.09"
@@ -23908,6 +23920,12 @@
         "data_base": "31/01/2017",
         "data_de_pagamento": "08/02/2017",
         "valor_por_cota": "0.20"
+    },
+    {
+        "fii": "CLIN11",
+        "data_base": "10/11/2026",
+        "data_de_pagamento": "17/11/2026",
+        "valor_por_cota": "0.90"
     },
     {
         "fii": "CLIN11",
@@ -43366,6 +43384,12 @@
         "data_base": "30/11/2016",
         "data_de_pagamento": "19/12/2016",
         "valor_por_cota": "0.25"
+    },
+    {
+        "fii": "FPAB11",
+        "data_base": "10/11/2026",
+        "data_de_pagamento": "17/11/2026",
+        "valor_por_cota": "2.10"
     },
     {
         "fii": "FPAB11",
