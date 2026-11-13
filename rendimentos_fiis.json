@@ -45427,6 +45427,12 @@
     },
     {
         "fii": "GAME11",
+        "data_base": "11/11/2026",
+        "data_de_pagamento": "24/11/2026",
+        "valor_por_cota": "0.10"
+    },
+    {
+        "fii": "GAME11",
         "data_base": "09/10/2026",
         "data_de_pagamento": "22/10/2026",
         "valor_por_cota": "0.10"
@@ -63613,6 +63619,12 @@
     },
     {
         "fii": "IBCR11",
+        "data_base": "11/11/2026",
+        "data_de_pagamento": "18/11/2026",
+        "valor_por_cota": "0.35"
+    },
+    {
+        "fii": "IBCR11",
         "data_base": "09/10/2026",
         "data_de_pagamento": "19/10/2026",
         "valor_por_cota": "0.59"
@@ -66544,6 +66556,12 @@
         "data_base": "10/04/2018",
         "data_de_pagamento": "17/04/2018",
         "valor_por_cota": "0.36"
+    },
+    {
+        "fii": "IRIM11",
+        "data_base": "11/11/2026",
+        "data_de_pagamento": "18/11/2026",
+        "valor_por_cota": "0.75"
     },
     {
         "fii": "IRIM11",
@@ -101161,6 +101179,12 @@
     },
     {
         "fii": "RBRR11",
+        "data_base": "11/11/2026",
+        "data_de_pagamento": "18/11/2026",
+        "valor_por_cota": "0.59"
+    },
+    {
+        "fii": "RBRR11",
         "data_base": "09/10/2026",
         "data_de_pagamento": "19/10/2026",
         "valor_por_cota": "0.73"
@@ -102448,6 +102472,12 @@
         "data_base": "16/05/2022",
         "data_de_pagamento": "23/05/2022",
         "valor_por_cota": "1.65"
+    },
+    {
+        "fii": "RBRY11",
+        "data_base": "11/11/2026",
+        "data_de_pagamento": "18/11/2026",
+        "valor_por_cota": "1.00"
     },
     {
         "fii": "RBRY11",
