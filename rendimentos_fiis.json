@@ -50725,6 +50725,12 @@
     },
     {
         "fii": "HCRI11",
+        "data_base": "12/11/2026",
+        "data_de_pagamento": "19/11/2026",
+        "valor_por_cota": "2.58"
+    },
+    {
+        "fii": "HCRI11",
         "data_base": "13/10/2026",
         "data_de_pagamento": "20/10/2026",
         "valor_por_cota": "2.58"
@@ -81112,6 +81118,12 @@
         "data_base": "07/12/2016",
         "data_de_pagamento": "14/12/2016",
         "valor_por_cota": "6.71"
+    },
+    {
+        "fii": "MCCI11",
+        "data_base": "12/11/2026",
+        "data_de_pagamento": "19/11/2026",
+        "valor_por_cota": "1.00"
     },
     {
         "fii": "MCCI11",
@@ -111811,6 +111823,12 @@
     },
     {
         "fii": "RZZR11",
+        "data_base": "12/11/2026",
+        "data_de_pagamento": "19/11/2026",
+        "valor_por_cota": "1.24"
+    },
+    {
+        "fii": "RZZR11",
         "data_base": "13/10/2026",
         "data_de_pagamento": "20/10/2026",
         "valor_por_cota": "1.24"
@@ -115681,6 +115699,12 @@
     },
     {
         "fii": "SNCI11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "25/11/2026",
+        "valor_por_cota": "1.00"
+    },
+    {
+        "fii": "SNCI11",
         "data_base": "15/10/2026",
         "data_de_pagamento": "23/10/2026",
         "valor_por_cota": "1.00"
@@ -116050,6 +116074,12 @@
         "data_base": "15/10/2021",
         "data_de_pagamento": "25/10/2021",
         "valor_por_cota": "0.78"
+    },
+    {
+        "fii": "SNEL11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "25/11/2026",
+        "valor_por_cota": "0.10"
     },
     {
         "fii": "SNEL11",
@@ -116920,6 +116950,12 @@
         "data_base": "07/07/2021",
         "data_de_pagamento": "15/07/2021",
         "valor_por_cota": "0.25"
+    },
+    {
+        "fii": "SNME11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "25/11/2026",
+        "valor_por_cota": "0.10"
     },
     {
         "fii": "SNME11",
@@ -118390,6 +118426,12 @@
         "data_base": "08/09/2022",
         "data_de_pagamento": "15/09/2022",
         "valor_por_cota": "0.56"
+    },
+    {
+        "fii": "TELM11",
+        "data_base": "12/11/2026",
+        "data_de_pagamento": "19/11/2026",
+        "valor_por_cota": "0.09"
     },
     {
         "fii": "TELM11",
@@ -129682,6 +129724,12 @@
         "data_base": "30/04/2024",
         "data_de_pagamento": "15/05/2024",
         "valor_por_cota": "0.08"
+    },
+    {
+        "fii": "VGIR11",
+        "data_base": "12/11/2026",
+        "data_de_pagamento": "19/11/2026",
+        "valor_por_cota": "0.12"
     },
     {
         "fii": "VGIR11",
