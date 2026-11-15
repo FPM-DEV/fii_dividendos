@@ -5713,6 +5713,12 @@
     },
     {
         "fii": "AURB11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "23/11/2026",
+        "valor_por_cota": "0.40"
+    },
+    {
+        "fii": "AURB11",
         "data_base": "14/10/2026",
         "data_de_pagamento": "21/10/2026",
         "valor_por_cota": "0.40"
@@ -18247,6 +18253,12 @@
     },
     {
         "fii": "BTLG11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "25/11/2026",
+        "valor_por_cota": "0.81"
+    },
+    {
+        "fii": "BTLG11",
         "data_base": "15/10/2026",
         "data_de_pagamento": "23/10/2026",
         "valor_por_cota": "0.81"
@@ -20449,6 +20461,12 @@
     },
     {
         "fii": "BVAR11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "24/11/2026",
+        "valor_por_cota": "5.00"
+    },
+    {
+        "fii": "BVAR11",
         "data_base": "15/10/2026",
         "data_de_pagamento": "23/10/2026",
         "valor_por_cota": "6.00"
@@ -20487,13 +20505,13 @@
         "fii": "BVAR11",
         "data_base": "15/07/2026",
         "data_de_pagamento": "23/07/2026",
-        "valor_por_cota": "4.65"
+        "valor_por_cota": "0.46"
     },
     {
         "fii": "BVAR11",
         "data_base": "15/07/2026",
         "data_de_pagamento": "23/07/2026",
-        "valor_por_cota": "0.46"
+        "valor_por_cota": "4.65"
     },
     {
         "fii": "BVAR11",
@@ -20523,13 +20541,13 @@
         "fii": "BVAR11",
         "data_base": "15/04/2026",
         "data_de_pagamento": "24/04/2026",
-        "valor_por_cota": "6.00"
+        "valor_por_cota": "0.46"
     },
     {
         "fii": "BVAR11",
         "data_base": "15/04/2026",
         "data_de_pagamento": "24/04/2026",
-        "valor_por_cota": "0.46"
+        "valor_por_cota": "6.00"
     },
     {
         "fii": "BVAR11",
@@ -20541,13 +20559,13 @@
         "fii": "BVAR11",
         "data_base": "13/03/2026",
         "data_de_pagamento": "23/03/2026",
-        "valor_por_cota": "5.30"
+        "valor_por_cota": "0.46"
     },
     {
         "fii": "BVAR11",
         "data_base": "13/03/2026",
         "data_de_pagamento": "23/03/2026",
-        "valor_por_cota": "0.46"
+        "valor_por_cota": "5.30"
     },
     {
         "fii": "BVAR11",
@@ -20565,25 +20583,25 @@
         "fii": "BVAR11",
         "data_base": "15/01/2026",
         "data_de_pagamento": "23/01/2026",
-        "valor_por_cota": "8.28"
+        "valor_por_cota": "0.46"
     },
     {
         "fii": "BVAR11",
         "data_base": "15/01/2026",
         "data_de_pagamento": "23/01/2026",
-        "valor_por_cota": "0.46"
-    },
-    {
-        "fii": "BVAR11",
-        "data_base": "15/12/2025",
-        "data_de_pagamento": "23/12/2025",
-        "valor_por_cota": "1.25"
+        "valor_por_cota": "8.28"
     },
     {
         "fii": "BVAR11",
         "data_base": "15/12/2025",
         "data_de_pagamento": "23/12/2025",
         "valor_por_cota": "7.00"
+    },
+    {
+        "fii": "BVAR11",
+        "data_base": "15/12/2025",
+        "data_de_pagamento": "23/12/2025",
+        "valor_por_cota": "1.25"
     },
     {
         "fii": "BVAR11",
@@ -46531,6 +46549,12 @@
     },
     {
         "fii": "GCRI11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "23/11/2026",
+        "valor_por_cota": "0.85"
+    },
+    {
+        "fii": "GCRI11",
         "data_base": "14/10/2026",
         "data_de_pagamento": "21/10/2026",
         "valor_por_cota": "0.85"
@@ -68461,6 +68485,12 @@
     },
     {
         "fii": "JCCJ11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "23/11/2026",
+        "valor_por_cota": "1.77"
+    },
+    {
+        "fii": "JCCJ11",
         "data_base": "14/10/2026",
         "data_de_pagamento": "21/10/2026",
         "valor_por_cota": "1.77"
@@ -87307,6 +87337,12 @@
     },
     {
         "fii": "OUJP11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "24/11/2026",
+        "valor_por_cota": "0.85"
+    },
+    {
+        "fii": "OUJP11",
         "data_base": "30/10/2026",
         "data_de_pagamento": "16/11/2026",
         "valor_por_cota": "1.50"
@@ -104647,6 +104683,12 @@
     },
     {
         "fii": "RCFF11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "23/11/2026",
+        "valor_por_cota": "0.15"
+    },
+    {
+        "fii": "RCFF11",
         "data_base": "14/10/2026",
         "data_de_pagamento": "21/10/2026",
         "valor_por_cota": "3.51"
@@ -107824,6 +107866,12 @@
         "data_base": "31/03/2020",
         "data_de_pagamento": "14/04/2020",
         "valor_por_cota": "0.18"
+    },
+    {
+        "fii": "RINV11",
+        "data_base": "13/11/2026",
+        "data_de_pagamento": "23/11/2026",
+        "valor_por_cota": "1.10"
     },
     {
         "fii": "RINV11",
