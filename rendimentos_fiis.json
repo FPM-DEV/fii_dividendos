@@ -877,6 +877,12 @@
     },
     {
         "fii": "AFHI11",
+        "data_base": "16/11/2026",
+        "data_de_pagamento": "24/11/2026",
+        "valor_por_cota": "0.97"
+    },
+    {
+        "fii": "AFHI11",
         "data_base": "15/10/2026",
         "data_de_pagamento": "22/10/2026",
         "valor_por_cota": "1.00"
